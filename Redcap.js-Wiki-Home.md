@@ -1,6 +1,4 @@
-# REDCap.js
-
-### Indiana University REDCap API Documentation
+## Indiana University REDCap API Documentation
 https://redcap.uits.iu.edu/api/help/
 
 ## Currently implemented modules
