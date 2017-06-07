@@ -5,6 +5,7 @@ https://redcap.uits.iu.edu/api/help/
 
 ## Currently implemented modules
 
-* Users (Export only)
+* [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module)
 * Project (Export only)
-* [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module) (Export only)
+* Survey
+* Users
