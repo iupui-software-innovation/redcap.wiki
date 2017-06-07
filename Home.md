@@ -7,5 +7,5 @@ https://redcap.uits.iu.edu/api/help/
 
 * [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module)
 * Project (Export only)
-* Survey
+* [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
 * Users
