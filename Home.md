@@ -12,3 +12,11 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 * [REDCap Version](https://github.iu.edu/csi/redcap.js/wiki/Redcap-Version-Module)
 * [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
 * [Users](https://github.iu.edu/csi/redcap.js/wiki/Users-Module)
+
+## Modules that still need implemented 
+* Arms
+* Events
+* Fields Names
+* Files
+* Records
+* Reports
