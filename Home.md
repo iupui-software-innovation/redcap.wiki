@@ -5,7 +5,7 @@ https://redcap.uits.iu.edu/api/help/
 Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/Usage-instructions) page to see how to implement this Node module into your project.
 
 ## Modules in Production
-* Project
+* Projects
 
 ## Modules in Development
 * [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Module)
