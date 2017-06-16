@@ -5,19 +5,19 @@ https://redcap.uits.iu.edu/api/help/
 Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/Usage-instructions) page to see how to implement this Node module into your project.
 
 ## Modules in Production
+* Fields Names
 * [Projects](https://github.iu.edu/csi/redcap.js/wiki/Projects)
+* Reports
+* [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
 
 ## Modules in Development
 * [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Module)
 * [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module)
 * Records
 * [REDCap Version](https://github.iu.edu/csi/redcap.js/wiki/Redcap-Version-Module)
-* [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
 * [Users](https://github.iu.edu/csi/redcap.js/wiki/Users-Module)
 
 ## Pending Modules 
 * Arms
 * Events
-* Fields Names
 * Files
-* Reports
