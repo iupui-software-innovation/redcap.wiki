@@ -11,6 +11,7 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 * [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
 
 ## Modules in Development
+* Files
 * [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Module)
 * [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module)
 * Records
@@ -20,4 +21,3 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 ## Pending Modules 
 * Arms
 * Events
-* Files
