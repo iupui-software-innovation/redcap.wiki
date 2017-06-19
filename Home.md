@@ -6,18 +6,18 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 
 ## Modules in Production
 * Fields Names
+* [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Module)
+* [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module)
 * [Projects](https://github.iu.edu/csi/redcap.js/wiki/Projects-Module)
 * [Records](https://github.iu.edu/csi/redcap.js/wiki/Records-Module)
 * [REDCap Version](https://github.iu.edu/csi/redcap.js/wiki/Redcap-Version-Module)
 * Reports
 * [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
+* [Users](https://github.iu.edu/csi/redcap.js/wiki/Users-Module)
 
 ## Modules in Development
 * Files
-* [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Module)
-* [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module)
 * Records
-* [Users](https://github.iu.edu/csi/redcap.js/wiki/Users-Module)
 
 ## Pending Modules 
 * Arms
