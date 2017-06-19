@@ -7,6 +7,7 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 ## Modules in Production
 * Fields Names
 * [Projects](https://github.iu.edu/csi/redcap.js/wiki/Projects-Module)
+* [Records](https://github.iu.edu/csi/redcap.js/wiki/Records-Module)
 * [REDCap Version](https://github.iu.edu/csi/redcap.js/wiki/Redcap-Version-Module)
 * Reports
 * [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
