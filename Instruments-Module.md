@@ -14,7 +14,7 @@ There are no required/optional parameters for exporting Instruments.
 
 ## Export Instrument-Event Mappings
 ### Optional Parameters
-* ```arms```: An array of arm number you want to pull events for. By default, all events will be pulled.
+* ```arms```: An array of arm numbers you want to pull events for. By default, all events will be pulled.
 
 ## Import Instrument-Event Mappings
 ### Required Parameters
