@@ -16,9 +16,9 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 * [Users](https://github.iu.edu/csi/redcap.js/wiki/Users-Module)
 
 ## Modules in Development
+* Arms
 * [Files](https://github.iu.edu/csi/redcap.js/wiki/Files-Module)
 * Records
 
 ## Pending Modules 
-* Arms
 * Events
