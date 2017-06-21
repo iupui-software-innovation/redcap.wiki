@@ -17,8 +17,6 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 
 ## Modules in Development
 * Arms
+* Events
 * [Files](https://github.iu.edu/csi/redcap.js/wiki/Files-Module)
 * Records
-
-## Pending Modules 
-* Events
