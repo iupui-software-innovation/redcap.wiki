@@ -1,4 +1,4 @@
-## Export
+## Export Metadata
 ### Method Name
 * ```export```
 
@@ -6,7 +6,7 @@
 * ```fields```: The specific field for which you want to retrieve data from.
 * ```forms```: The form for which you want to retrieve metadata from.
 
-## Import
+## Import Metadata
 ### Method Name
 * ```import```
 
