@@ -1,7 +1,13 @@
 ## Export Instruments (Data Entry Forms)
+### Method Name
+* ```export```
+
 There are no required/optional parameters for exporting Instruments.
 
 ## Export PDF File of Instruments
+### Method Name
+* ```exportPdf```
+
 ### Required Parameters
 * ```fileName```: Name of the PDF file.
 
@@ -13,9 +19,15 @@ There are no required/optional parameters for exporting Instruments.
 * ```record```: The record ID. The record's name in the project.
 
 ## Export Instrument-Event Mappings
+### Method Name
+* ```exportMappings```
+
 ### Optional Parameters
 * ```arms```: An array of arm numbers you want to pull events for. By default, all events will be pulled.
 
 ## Import Instrument-Event Mappings
+### Method Name
+* ```importMappings```
+
 ### Required Parameters
 * ```data```: The data for an arm you'd like to import. Check the "Import Instrument-Event Mappings" section of the REDCap API documentation for detailed info.
