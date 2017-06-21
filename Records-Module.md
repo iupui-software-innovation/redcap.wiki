@@ -4,7 +4,7 @@
 * type: 'flat' to get all values for each record in one object, or 'eav' to get each field separately
 
 ### Optional Parameters
-* ```records```: an array of record names to pull. If omitted, all records are pulled.  
+* ```records```: an array of record names to pull. If omitted, all records are pulled. **If this parameter is provided, only one record (seemingly the highest numbered record ID provided) will be returned. Recommend not using this parameter if you need multiple records pulled.**
 * ```fields```: an array of field names to pull. If omitted, all fields are pulled.  
 * ```forms```: an array of form names you wish to pull records for (spaces replaced with underscores). If omitted, all records are pulled.  
 * ```events```: an array of event names to pull records for (for longitudinal projects)
