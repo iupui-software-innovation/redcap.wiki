@@ -31,5 +31,5 @@ projects.importInfo(params, function(err, res) {
   }
 
   console.log(res); // prints 2
-}
+});
 ```
