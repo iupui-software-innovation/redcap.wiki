@@ -1,10 +1,14 @@
 ## Export Instruments (Data Entry Forms)
+Returns an array of objects representing all instruments in the project. The objects contain both the `instrument_name` and `instrument_label`.
+
 ### Method Name
 * ```export```
 
 There are no required/optional parameters for exporting Instruments.
 
 ## Export PDF File of Instruments
+Exports a PDF file with the project's instruments. If certain optional parameters are added, you can specify what instruments and records you want to use as well as where to save the file.
+
 ### Method Name
 * ```exportPdf```
 
@@ -19,6 +23,8 @@ There are no required/optional parameters for exporting Instruments.
 * ```record```: The record ID. The record's name in the project.
 
 ## Export Instrument-Event Mappings
+Exports an array of objects that represent the instrument-event mappings for the project.
+
 ### Method Name
 * ```exportMappings```
 
@@ -26,6 +32,8 @@ There are no required/optional parameters for exporting Instruments.
 * ```arms```: An array of arm numbers you want to pull events for. By default, all events will be pulled.
 
 ## Import Instrument-Event Mappings
+Allows the user to import an array of objects that represent the instrument-event mappings for the project.
+
 ### Method Name
 * ```importMappings```
 
