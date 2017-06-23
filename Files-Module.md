@@ -1,7 +1,7 @@
 ## Export File
 Exports a file for a given record, field, and event. Currently, the file can only be exported to the root directory of the redcap.js module.
 ### Method Name
-* ```files.export```
+* ```export```
 
 ### Required Parameters
 * ```record```: The record of the file you want to export.
@@ -12,7 +12,7 @@ Exports a file for a given record, field, and event. Currently, the file can onl
 ## Import File
 Imports a file provided by the user to a given record, field, and event.
 ### Method Name
-* ```files.import```
+* ```import```
 
 ### Required Parameters
 * ```record```: The record you'd like to import your file to.
@@ -24,7 +24,7 @@ Imports a file provided by the user to a given record, field, and event.
 ## Delete File
 Deletes a file at a given record, field, and event.
 ### Method Name
-* ```files.delete```
+* ```delete```
 
 ### Required Parameters
 * ```record```: The record of the file you want to delete.
