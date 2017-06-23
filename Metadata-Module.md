@@ -1,4 +1,6 @@
 ## Export Metadata
+Exports all metadata forthe project.
+
 ### Method Name
 * ```export```
 
@@ -7,6 +9,7 @@
 * ```forms```: The form for which you want to retrieve metadata from.
 
 ## Import Metadata
+Allows the user to import metadata for the project. If REDCap works as intended, it should create a snapshot of the data dictionary before this method is called, should you import bad data.
 ### Method Name
 * ```import```
 
