@@ -19,8 +19,7 @@ Imports a file provided by the user to a given record, field, and event.
 * ```field```: The name of the field where the file will be saved.
 * ```event```: (Only for longitudinal projects, leave as a blank string otherwise) The unique event name.
 * ```repeat_instance```: (Only for projects with repeating instruments or events) The repeat instance number of the repeating event/instrument. Default value is ```1```.
-* ```file```: The contents of the file you're importing.
-
+* ```file```: The name of the file you want to import. Currently, the file must be placed in the root directory of redcap.js to work.
 ## Delete File
 Deletes a file at a given record, field, and event.
 ### Method Name
