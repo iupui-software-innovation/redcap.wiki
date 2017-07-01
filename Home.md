@@ -8,6 +8,7 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 * [Arms](https://github.iu.edu/csi/redcap.js/wiki/Arms-Module)
 * Events
 * Fields Names
+* [Files](https://github.iu.edu/csi/redcap.js/wiki/Files-Module)
 * [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Module)
 * [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module)
 * [Projects](https://github.iu.edu/csi/redcap.js/wiki/Projects-Module)
@@ -16,6 +17,3 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 * Reports
 * [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
 * [Users](https://github.iu.edu/csi/redcap.js/wiki/Users-Module)
-
-## Modules in Development
-* [Files](https://github.iu.edu/csi/redcap.js/wiki/Files-Module)
