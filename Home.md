@@ -4,7 +4,7 @@ https://redcap.uits.iu.edu/api/help/
 ## How to use REDCap.js
 Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/Usage-instructions) page to see how to implement this Node module into your project.
 
-## Modules in Production
+## REDCAP.js Modules
 * [Arms](https://github.iu.edu/csi/redcap.js/wiki/Arms-Module)
 * Events
 * Fields Names
