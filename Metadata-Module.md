@@ -1,5 +1,5 @@
 ## Export Metadata
-Exports all metadata forthe project.
+Exports all metadata for the project.
 
 ### Method Name
 * ```export```
