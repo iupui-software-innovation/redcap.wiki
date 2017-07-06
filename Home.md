@@ -1,10 +1,10 @@
 ## Indiana University REDCap API Documentation
 https://redcap.uits.iu.edu/api/help/
 
-## How to use REDCap.js
+## How to use redcap.js
 Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/Usage-instructions) page to see how to implement this Node module into your project.
 
-## REDCAP.js Modules
+## redcap.js Modules
 * [Arms](https://github.iu.edu/csi/redcap.js/wiki/Arms-Module)
 * Events
 * Fields Names
