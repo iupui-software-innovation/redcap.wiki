@@ -7,7 +7,7 @@ Exports an array of objects representing the users participating in the creation
 Export has no optional/required parameters.
 
 ## Import Users
-Allows you to add/remove users into/from your projects.
+Allows you to add/remove users to/from your projects.
 
 ### Method Name
 * ```import```
