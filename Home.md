@@ -6,7 +6,7 @@ Please visit the [usage instructions](https://github.iu.edu/csi/redcap.js/wiki/U
 
 ## redcap.js Modules
 * [Arms](https://github.iu.edu/csi/redcap.js/wiki/Arms-Module)
-* Events
+* [Events](https://github.iu.edu/csi/redcap.js/wiki/Events-Module)
 * Fields Names
 * [Files](https://github.iu.edu/csi/redcap.js/wiki/Files-Module)
 * [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Module)
