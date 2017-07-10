@@ -5,8 +5,8 @@ Exports all metadata for the project.
 * ```export```
 
 ### Optional Parameters
-* ```fields```: The specific field for which you want to retrieve data from.
-* ```forms```: The form for which you want to retrieve metadata from.
+* ```fields```: An array containing the specific field(s) for which you want to retrieve data from.
+* ```forms```: An array containing the form(s) for which you want to retrieve metadata from.
 
 ## Import Metadata
 Allows the user to import metadata for the project. If REDCap works as intended, it should create a snapshot of the data dictionary before this method is called, should you import bad data.
