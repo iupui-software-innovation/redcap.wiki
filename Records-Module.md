@@ -44,7 +44,7 @@ flat: [ { record_id: "1", some_field: 1, some_other_field: 1 }, { record_id: "2"
 ```
 Example:  
 ```javascript
-var data = JSON.stringify([
+var data = [
   {
     record_id: "1",
     some_field: 1,
@@ -54,7 +54,7 @@ var data = JSON.stringify([
     record_id: "2",
     some_other_field: 0
   }
-]);
+];
 var opts = {
   data: data,
   type: 'flat', 
