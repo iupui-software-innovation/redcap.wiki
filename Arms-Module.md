@@ -6,7 +6,6 @@ Exports all the arms for a given project unless given an array of arms to export
 
 ### Optional Parameters
 * ```arms```: An array of specific arms you wish to pull.
-* ```Token```: The API Token.
 
 ## Import Arms
 Imports arms into a project or rename currently existing arms. Returns the number of arms imported.
