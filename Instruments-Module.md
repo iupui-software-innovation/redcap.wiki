@@ -3,10 +3,7 @@ Returns an array of objects representing all instruments in the project. The obj
 
 ### Method Usage
 ```
-    var params = {
-      arms: [1]
-    };
-    redcap.instruments.export (params, function (err, res) {
+    redcap.instruments.export (null, function (err, res) {
       expect (err).to.be.null;
       expect (res).to.not.be.null;
       expect (res).to.be.an ('array');
@@ -19,8 +16,21 @@ There are no required/optional parameters for exporting Instruments.
 ## Export PDF File of Instruments
 Exports a PDF file with the project's instruments. If certain optional parameters are added, you can specify what instruments and records you want to use as well as where to save the file.
 
-### Method Name
-* ```exportPdf```
+### Method Usage
+```
+    var params = {
+      instrument: '',
+      event: '',
+      record: '',
+      directory: '',
+      fileName: 'test'
+    };
+
+    redcap.instruments.exportPdf (params, function (err, res) {
+      expect (err).to.be.null;
+      done ();
+    });
+```
 
 ### Required Parameters
 * ```fileName```: Name of the PDF file.
@@ -35,17 +45,44 @@ Exports a PDF file with the project's instruments. If certain optional parameter
 ## Export Instrument-Event Mappings
 Exports an array of objects that represent the instrument-event mappings for the project.
 
-### Method Name
-* ```exportMappings```
+### Method Usage
+```
+    var params = {
+      arms: [1]
+    };
+
+    redcap.instruments.exportMappings (params, function (err, res) {
+      expect (err).to.be.null;
+      expect (res).to.not.be.null;
+      expect (res).to.be.an ('array');
+      done ();
+    });
+```
 
 ### Optional Parameters
 * ```arms```: An array of arm numbers you want to pull events for. By default, all events will be pulled.
 
 ## Import Instrument-Event Mappings
-Allows the user to import an array of objects that represent the instrument-event mappings for the project.
+Allows the user to import an array of objects that represent the instrument-event mappings for the project. Returns the number of updated mappings.
 
 ### Method Name
-* ```importMappings```
+```
+      var params = {
+        data: [
+          {
+            "arm_num": 1,
+            "unique_event_name": "event_1_arm_1",
+            "form": "test_followup_survey"
+          }
+        ]
+      };
+
+      redcap.instruments.importMappings (params, function (err, res) {
+        expect (err).to.be.null;
+        expect (res).to.equal (1);
+        done ();
+      });
+```
 
 ### Required Parameters
 * ```data```: The data for an arm you'd like to import. Check the "Import Instrument-Event Mappings" section of the REDCap API documentation for detailed info.
