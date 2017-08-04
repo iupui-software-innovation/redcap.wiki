@@ -7,7 +7,7 @@ Exports a list of field names (i.e. variables used during exports and imports). 
       field: 'record_id'
     };
 
-    exportList (params, function (error, res) {
+    redcap.fieldNames.exportList (params, function (error, res) {
       expect (error).to.be.null;
       expect (res).to.be.an ('array');
       expect (res.length).to.equal (1);
