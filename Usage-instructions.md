@@ -1,5 +1,5 @@
 ## redcap.js initialization
-`var recap = require('redcap')(token, options);`  
+`var redcap = require('redcap.js')(token, options);`  
 
 Where `token` is the API token for your project, and `options` is a hash:  
     ```options.host```: the hostname of the redcap server (e.g. redcap.uits.iu.edu)  
