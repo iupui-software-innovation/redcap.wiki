@@ -1,7 +1,21 @@
 ## Export File
 Exports a file for a given record, field, and event. Currently, the file can only be exported to the root directory of the redcap.js module.
-### Method Name
-* ```export```
+### Method Usage
+```
+    var params = {
+      record: '1',
+      field: 'testfile',
+      event: 'event_1_arm_1',
+      directory: '',
+      repeat_instance: ''
+    };
+
+    exportFunc (params, function (err, res) {
+      expect (err).to.be.null;
+      expect (res).to.not.be.null;
+      done ();
+    });
+```
 
 ### Required Parameters
 * ```record```: The record of the file you want to export.
