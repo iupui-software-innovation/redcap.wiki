@@ -10,7 +10,7 @@ Exports a file for a given record, field, and event. Currently, the file can onl
       repeat_instance: ''
     };
 
-    exportFunc (params, function (err, res) {
+    redcap.files.export (params, function (err, res) {
       expect (err).to.be.null;
       expect (res).to.not.be.null;
       done ();
@@ -25,8 +25,23 @@ Exports a file for a given record, field, and event. Currently, the file can onl
 
 ## Import File
 Imports a file provided by the user to a given record, field, and event.
-### Method Name
-* ```import```
+### Method Usage
+```
+    var params = {
+      file: 'filesImportTestFile.txt',
+      directory: '',
+      record: '1',
+      field: 'testfile',
+      event: 'event_1_arm_1',
+      repeat_instance: 1
+    };
+
+    redcap.files.import(params, function (err, res) {
+      expect (err).to.be.null;
+      expect (res).to.not.be.null;
+      done ();
+    });
+```
 
 ### Required Parameters
 * ```record```: The record you'd like to import your file to.
@@ -38,8 +53,20 @@ Imports a file provided by the user to a given record, field, and event.
 
 ## Delete File
 Deletes a file at a given record, field, and event.
-### Method Name
-* ```delete```
+### Method Usage
+```
+    var params = {
+      record: '1',
+      field: 'testfile',
+      event: 'event_1_arm_1',
+      repeat_instance: '1'
+    };
+
+    redcap.files.delete (params, function (err, res) {
+      expect (err).to.be.null;
+      done ();
+    });
+```
 
 ### Required Parameters
 * ```record```: The record of the file you want to delete.
