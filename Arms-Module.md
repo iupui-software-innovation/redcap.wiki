@@ -32,7 +32,7 @@ Imports arms into a project or rename currently existing arms. Returns the numbe
   };
 
   redcap.arms.import (params, function (error, res) {
-    expect (res).to.equal (1);
+    expect (res).to.be.a ('number').that.equals (1);
     done ();
   });
 ```
@@ -51,7 +51,7 @@ Deletes arms in a given array. This method only works if a project is in Develop
     };
 
     redcap.arms.delete (params, function (error, res) {
-      expect (res).to.equal (2);
+      expect (res).to.be.a ('number').that.equals (2);
       done ();
     });
 ```
