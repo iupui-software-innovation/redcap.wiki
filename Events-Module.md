@@ -1,8 +1,18 @@
 ## Export Events
-Exports all the events for a given project unless given an array of arms to export events from.
+Exports all the events for a given project in an array unless given an array of arms to export events from.
 
-### Method Name
-* ```export```
+### Method Usage
+```
+    var params = {
+      arms: ['1', '2']
+    }
+
+    redcap.events.export (params, function (err, res) {
+      expect (res).to.be.an ('array');
+      expect (res.length).to.equal (2);
+      done ();
+    });
+```
 
 ### Optional Parameters
 * ```arms```: An array of specific arms you wish to pull events for.
@@ -10,8 +20,24 @@ Exports all the events for a given project unless given an array of arms to expo
 ## Import events
 Imports events into a project or change the attributes of currently existing events. Returns the number of events imported.
 
-### Method Name
-* ```import```
+### Method Usage
+```
+      var params = {
+        data: [
+          {
+            event_name: "import_test_event",
+            arm_num: "1",
+            unique_event_name: "import_test_event_arm_1"
+          }
+        ],
+        override: 0
+      };
+
+      redcap.events.import (params, function (error, res) {
+        expect (res).to.be.a ('number').that.equals (1);
+        done ();
+      });
+```
 
 ### Required Parameters
 * ```override```: If set to 1, all existing events are erased and any new events in data will be imported. By default, this is set to 0, which only allows adding events and renaming existing ones.
@@ -21,8 +47,20 @@ Imports events into a project or change the attributes of currently existing eve
 ## Delete Events
 Deletes events in a given array. This method only works if a project is in Development status due to its destructive nature. Any events that are deleted will also have any records/data that have been collected with that event deleted.
 
-### Method Name
-* ```delete```
+### Method Usage
+```
+    var params = {
+      events: [
+        'import_test_event_arm_1',
+        'import_test_event2_arm_1'
+      ]
+    };
+
+    deleteEvents (params, function (error, res) {
+      expect (res).to.be.a ('number').that.equals (2);
+      done ();
+    });
+```
 
 ### Required Parameters
 * ```events```: An array of event names for events you wish to delete.
