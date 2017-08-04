@@ -1,8 +1,18 @@
 ## Export Instruments (Data Entry Forms)
 Returns an array of objects representing all instruments in the project. The objects contain both the `instrument_name` and `instrument_label`.
 
-### Method Name
-* ```export```
+### Method Usage
+```
+    var params = {
+      arms: [1]
+    };
+    redcap.instruments.export (params, function (err, res) {
+      expect (err).to.be.null;
+      expect (res).to.not.be.null;
+      expect (res).to.be.an ('array');
+      done ();
+    });
+```
 
 There are no required/optional parameters for exporting Instruments.
 
