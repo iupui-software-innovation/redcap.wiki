@@ -2,7 +2,7 @@
 Exports all the events for a given project in an array unless given an array of arms to export events from.
 
 ### Method Usage
-```
+```javascript
     var params = {
       arms: ['1', '2']
     }
@@ -21,7 +21,7 @@ Exports all the events for a given project in an array unless given an array of 
 Imports events into a project or change the attributes of currently existing events. Returns the number of events imported.
 
 ### Method Usage
-```
+```javascript
       var params = {
         data: [
           {
@@ -48,7 +48,7 @@ Imports events into a project or change the attributes of currently existing eve
 Deletes events in a given array. This method only works if a project is in Development status due to its destructive nature. Any events that are deleted will also have any records/data that have been collected with that event deleted.
 
 ### Method Usage
-```
+```javascript
     var params = {
       events: [
         'import_test_event_arm_1',
