@@ -2,7 +2,7 @@
 Exports all metadata for the project in an array unless given an array of forms/fields to pull the metadata from.
 
 ### Method Usage
-```
+```javascript
     var params = {
       forms: ['test_followup_survey'],
       fields: ['testfile']
@@ -23,7 +23,7 @@ Exports all metadata for the project in an array unless given an array of forms/
 ## Import Metadata
 Allows the user to import metadata for the project. If REDCap works as intended, it should create a snapshot of the data dictionary before this method is called, should you import bad data. Returns the number of values updated.
 ### Method Name
-```
+```javascript
     var params = {
       data: []
     };
