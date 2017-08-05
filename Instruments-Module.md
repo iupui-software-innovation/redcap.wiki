@@ -2,7 +2,7 @@
 Returns an array of objects representing all instruments in the project. The objects contain both the `instrument_name` and `instrument_label`.
 
 ### Method Usage
-```
+```javascript
     redcap.instruments.export (null, function (err, res) {
       expect (err).to.be.null;
       expect (res).to.not.be.null;
@@ -17,7 +17,7 @@ There are no required/optional parameters for exporting Instruments.
 Exports a PDF file with the project's instruments. If certain optional parameters are added, you can specify what instruments and records you want to use as well as where to save the file.
 
 ### Method Usage
-```
+```javascript
     var params = {
       instrument: '',
       event: '',
@@ -46,7 +46,7 @@ Exports a PDF file with the project's instruments. If certain optional parameter
 Exports an array of objects that represent the instrument-event mappings for the project.
 
 ### Method Usage
-```
+```javascript
     var params = {
       arms: [1]
     };
@@ -65,8 +65,8 @@ Exports an array of objects that represent the instrument-event mappings for the
 ## Import Instrument-Event Mappings
 Allows the user to import an array of objects that represent the instrument-event mappings for the project. Returns the number of updated mappings.
 
-### Method Name
-```
+### Method Usage
+```javascript
       var params = {
         data: [
           {
