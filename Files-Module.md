@@ -1,7 +1,7 @@
 ## Export File
 Exports a file for a given record, field, and event. Currently, the file can only be exported to the root directory of the redcap.js module.
 ### Method Usage
-```
+```javascript
     var params = {
       record: '1',
       field: 'testfile',
@@ -26,7 +26,7 @@ Exports a file for a given record, field, and event. Currently, the file can onl
 ## Import File
 Imports a file provided by the user to a given record, field, and event.
 ### Method Usage
-```
+```javascript
     var params = {
       file: 'filesImportTestFile.txt',
       directory: '',
@@ -54,7 +54,7 @@ Imports a file provided by the user to a given record, field, and event.
 ## Delete File
 Deletes a file at a given record, field, and event.
 ### Method Usage
-```
+```javascript
     var params = {
       record: '1',
       field: 'testfile',
