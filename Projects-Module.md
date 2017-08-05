@@ -3,7 +3,7 @@
 ### Optional Parameters
 This method does not require any parameters (you do still have to pass a params object at this time, however)  
 Example:  
-```javscript
+```javascript
 projects.exportInfo({}, function(err, res) {
   if (err) {
     // handle error
