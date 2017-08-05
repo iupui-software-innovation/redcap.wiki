@@ -16,7 +16,7 @@
 * ```filterLogic```: A string of logic text that will filter the data to be exported. For example, [age] > 30 will only export records where the age field is greater than 30.
 
 Example:  
-```javscript
+```javascript
 var body = {
   type: 'flat'
 }
