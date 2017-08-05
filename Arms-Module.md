@@ -2,7 +2,7 @@
 Exports all the arms for a given project unless given an array of arms to export.
 
 ### Method Usage
-```
+```javascript
     var params = {
       arms: ['1']
     };
@@ -20,7 +20,7 @@ Exports all the arms for a given project unless given an array of arms to export
 Imports arms into a project or rename currently existing arms. Returns the number of arms imported.
 
 ### Method Usage
-```
+```javascript
   var params = {
     data: [
       {
@@ -45,7 +45,7 @@ Imports arms into a project or rename currently existing arms. Returns the numbe
 Deletes arms in a given array. This method only works if a project is in Development status due to its destructive nature. Any arms that are deleted will also have their corresponding events deleted, as will any records/data that have been collected with that arm. Returns the number of arms deleted.
 
 ### Method Usage
-```
+```javascript
     var params = {
       arms: ['3', '4']
     };
