@@ -16,3 +16,11 @@ Please note that all data export through this format will be in flat format, not
 * ```rawOrLabel```: Export the raw coded values or labels for the options of multiple choice fields. This defaults to raw unless label is specified.
 * ```rawOrLabelHeaders```: Export the variable/field names (`raw`) or the field labels (`label`). This defaults to raw unless label is specified.
 * ```exportCheckboxLabel```: (Defaults to false unless true is given). Specifies the format of checkbox field values specifically when exporting the data as labels. When exporting labels, by default, all checkboxes will either have a value 'Checked' if they are checked or 'Unchecked' if not checked. But if this attribute is set to true, it will instead export the checkbox value as the checkbox option's label (e.g., 'Choice 1') if checked or it will be empty if not checked. If `rawOrLabel` is set to false, this value will be disregarded.
+
+### Method Usage
+```redcap.reports.export (params, function (err, res) {
+      expect (res).to.be.an ('array');
+      expect (res.length).to.equal (2);
+      done ();
+    });
+```
