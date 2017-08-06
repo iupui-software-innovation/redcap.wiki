@@ -19,7 +19,7 @@ Please note that all data export through this format will be in flat format, not
 
 ### Method Usage
 ```
-  redcap.reports.export (params, function (err, res) {
+  redcap.reports.export ({report_id: 20785}, function (err, res) {
       expect (error).to.be.null;
       expect (res).to.not.be.null;
       done ();
