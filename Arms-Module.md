@@ -53,9 +53,6 @@ Deletes arms in a given array. This method only works if a project is in Develop
     };
 
     redcap.arms.delete (params, function (error, res) {
-      if (error) {
-        console.log (error);
-      }
       expect (error).to.be.null;
       expect (res).to.be.a ('number').that.equals (2);
       done ();
