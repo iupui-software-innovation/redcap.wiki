@@ -8,6 +8,7 @@ Exports all the arms for a given project unless given an array of arms to export
     };
 
     redcap.arms.export (params, function (error, res) {
+      expect (error).to.be.null;
       expect (res).to.be.an ('array').of.length (1);
       done ();
     });
