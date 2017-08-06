@@ -19,9 +19,9 @@ Please note that all data export through this format will be in flat format, not
 
 ### Method Usage
 ```
-redcap.reports.export (params, function (err, res) {
-      expect (res).to.be.an ('array');
-      expect (res.length).to.equal (2);
+  redcap.reports.export (params, function (err, res) {
+      expect (error).to.be.null;
+      expect (res).to.not.be.null;
       done ();
-    });
+  });
 ```
