@@ -2,11 +2,10 @@
 ### Method Usage
 ```javascript
 projects.exportInfo({}, function(err, res) {
-  if (err) {
-    // handle error
-    return;
-  }
-  console.log(res); // res is a hash containing project info
+      expect (err).to.be.null;
+      expect (res).to.not.be.empty;
+      expect (res.project_title).to.equal ('REDCap.js (Test)');
+      done ();
  }
 ```  
 
