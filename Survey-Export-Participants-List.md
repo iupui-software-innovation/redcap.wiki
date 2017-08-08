@@ -1,0 +1,21 @@
+## Export Survey Participants List
+Exports an array of objects representing participants in a given instrument and event.
+
+### Method Usage
+```javascript
+    var params = {
+      instrument: 'effective_transitional_care_checklist',
+      event: 'event_1_arm_1'
+    };
+
+    redcap.survey.exportParticipants (params, function (err, res) {
+      expect (err).to.be.null;
+      expect (res).to.be.an ('array');
+      done ();
+    });
+```
+
+### Required Parameters
+* ```instrument```: The instrument name show in the second column of the Data Dictionary.
+* ```event```: The specific event name (for longitudinal projects only).
+
