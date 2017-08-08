@@ -1,4 +1,4 @@
-## Generate Next Record Name Test
+## Generate Next Record Name
 ### Method Usage
 ```javascript
 projects.generateModule({}, function(err, res) {
