@@ -1,4 +1,4 @@
 # Arms Functions:
-* [Export File](https://github.iu.edu/csi/redcap.js/wiki/File-Export)
-* [Import File](https://github.iu.edu/csi/redcap.js/wiki/File-Import)
-* [Delete File](https://github.iu.edu/csi/redcap.js/wiki/File-Delete)
+* [Export Files](https://github.iu.edu/csi/redcap.js/wiki/Files-Export)
+* [Import Files](https://github.iu.edu/csi/redcap.js/wiki/Files-Import)
+* [Delete Files](https://github.iu.edu/csi/redcap.js/wiki/Files-Delete)
