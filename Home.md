@@ -14,7 +14,7 @@ If you're contributing to redcap.js and would like to know how things work, plea
 * [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instrument--Module)
 * [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata--Module)
 * [Projects](https://github.iu.edu/csi/redcap.js/wiki/Projects--Module)
-* [Records](https://github.iu.edu/csi/redcap.js/wiki/Records-Module)
+* [Records](https://github.iu.edu/csi/redcap.js/wiki/Records--Module)
 * [REDCap Version](https://github.iu.edu/csi/redcap.js/wiki/Redcap-Version-Module)
 * [Reports](https://github.iu.edu/csi/redcap.js/wiki/Reports-Module)
 * [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey-Module)
