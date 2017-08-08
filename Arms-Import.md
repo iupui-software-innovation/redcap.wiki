@@ -1,0 +1,27 @@
+
+## Import Arms
+Imports arms into a project or rename currently existing arms. Returns the number of arms imported.
+
+### Method Usage
+```javascript
+  var params = {
+    data: [
+      {
+        "arm_num": 1,
+        "name": "Drug A"
+      }
+    ],
+    override: 0
+  };
+
+  redcap.arms.import (params, function (error, res) {
+    expect(error).to.be.null;
+    expect (res).to.be.a ('number').that.equals (1);
+    done ();
+  });
+```
+
+### Required Parameters
+* ```override```: If set to 1, all existing arms are erased and any new arms in data will be imported. By default, this is set to 0, which only allows adding arms and renaming existing ones.
+* ```data```: The arms you wish to import/update. Arms must contain two attributes. `arm_num` and `name`.
+
