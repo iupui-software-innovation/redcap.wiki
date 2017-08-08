@@ -12,7 +12,7 @@ If you're contributing to redcap.js and would like to know how things work, plea
 * [Field Names](https://github.iu.edu/csi/redcap.js/wiki/Field-Names--Module)
 * [Files](https://github.iu.edu/csi/redcap.js/wiki/Files--Module)
 * [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instrument--Module)
-* [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata-Module)
+* [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata--Module)
 * [Projects](https://github.iu.edu/csi/redcap.js/wiki/Projects-Module)
 * [Records](https://github.iu.edu/csi/redcap.js/wiki/Records-Module)
 * [REDCap Version](https://github.iu.edu/csi/redcap.js/wiki/Redcap-Version-Module)
