@@ -8,12 +8,9 @@ var params = {
   }
 };
 projects.importInfo(params, function(err, res) {
-  if (err) {
-    //handle error
-    return;
-  }
-
-  console.log(res); // prints 2
+    expect (err).to.be.null;
+    expect (res).to.equal (2);
+    done ();
 });
 ```
 
