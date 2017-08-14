@@ -3,7 +3,7 @@ Exports the current REDCap version as a string.
 
 ### Method Usage
 ```javascript
-    redcap.redcapVersion.export (null, function (error, res) {
+    redcap.redcapVersion.export (function (error, res) {
       expect (error).to.be.null;
       expect (res).to.not.be.null;
       expect (res).to.be.a ('string');
