@@ -1,7 +1,7 @@
 ## Export Project Info
 ### Method Usage
 ```javascript
-redcap.projects.export ({}, function(err, res) {
+redcap.projects.export (function(err, res) {
       expect (err).to.be.null;
       expect (res).to.not.be.empty;
       expect (res.project_title).to.equal ('REDCap.js (Test)');
