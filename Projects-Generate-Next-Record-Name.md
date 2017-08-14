@@ -1,12 +1,11 @@
 ## Generate Next Record Name
 ### Method Usage
 ```javascript
-projects.generateModule({}, function(err, res) {
-      expect (err).to.be.null;
-      expect (res).to.not.be.empty;
-      expect (res.project_title).to.equal ('REDCap.js (Test)');
+redcap.projects.generateNextRecordName ({}, function(err, res) {
+      expect (error).to.be.null;
+      expect (res).to.be.a ('number');
       done ();
- }
+}
 ```  
 
 ### Optional Parameters
