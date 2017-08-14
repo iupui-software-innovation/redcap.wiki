@@ -1,4 +1,6 @@
 ## Import Records
+Import a set of records for a project.
+
 ### Method Usage
 ```javascript
 var data = [
