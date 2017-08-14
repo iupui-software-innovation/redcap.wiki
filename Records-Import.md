@@ -12,13 +12,14 @@ var data = [
     some_other_field: 0
   }
 ];
-var opts = {
+
+var params = {
   data: data,
   type: 'flat', 
   overwriteBehavior: 'normal',
 };
 
-records.importRecords (opts, function (err, res) {
+redcap.records.importRecords (params, function (err, res) {
   if (err) {
     // handle error
     return;
