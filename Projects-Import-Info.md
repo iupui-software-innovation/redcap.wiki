@@ -8,7 +8,7 @@ var params = {
   }
 };
 
-redcap.projects.importInfo (params, function(err, res) {
+redcap.projects.import (params, function(err, res) {
     expect (err).to.be.null;
     expect (res).to.equal (2);
     done ();
