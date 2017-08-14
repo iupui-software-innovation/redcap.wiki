@@ -4,13 +4,13 @@
 var body = {
   type: 'flat'
 }
-records.exportRecords(body, function(err, res) {
+redcap.records.export (body, function(err, res) {
   if (err) {
     // handle error
     return;
   }
   console.log(res); // res is an array of records
- }
+}
 ```  
 
 ### Required Parameters
