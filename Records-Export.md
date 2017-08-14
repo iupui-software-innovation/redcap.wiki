@@ -1,10 +1,11 @@
 ## Export Records
 ### Method Usage
 ```javascript
-var body = {
+var params = {
   type: 'flat'
 }
-redcap.records.export (body, function(err, res) {
+
+redcap.records.export (params, function(err, res) {
   if (err) {
     // handle error
     return;
