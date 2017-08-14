@@ -3,7 +3,7 @@ Returns an array of objects representing all instruments in the project. The obj
 
 ### Method Usage
 ```javascript
-    redcap.instruments.export (null, function (err, res) {
+    redcap.instruments.export (function (err, res) {
       expect (err).to.be.null;
       expect (res).to.not.be.null;
       expect (res).to.be.an ('array');
