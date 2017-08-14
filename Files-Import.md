@@ -12,7 +12,7 @@ Imports a file provided by the user to a given record, field, and event.
       repeat_instance: 1
     };
 
-    redcap.files.import(params, function (err, res) {
+    redcap.files.import (params, function (err, res) {
       expect (err).to.be.null;
       expect (res).to.not.be.null;
       done ();
