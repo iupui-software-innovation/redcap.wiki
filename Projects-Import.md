@@ -1,4 +1,6 @@
 ## Import Project Info
+Allows you to import basic project attributes. Please check the export method documentation for a list of all attributes that can be imported. Returns the number of values accepted from the import, even if the new value is the same.
+
 ### Method Usage
 ```javascript
 var params = {
