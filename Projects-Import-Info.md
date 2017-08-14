@@ -7,7 +7,8 @@ var params = {
     surveys_enabled: 1
   }
 };
-projects.importInfo(params, function(err, res) {
+
+redcap.projects.importInfo (params, function(err, res) {
     expect (err).to.be.null;
     expect (res).to.equal (2);
     done ();
