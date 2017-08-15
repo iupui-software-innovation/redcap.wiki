@@ -4,6 +4,9 @@ Exports all the arms for a given project unless given an array of arms to export
 ### Optional Parameters
 * ```arms```: An array of specific arms you wish to pull.
 
+### Return Value
+
+
 ## Method Usage
 ```javascript
     var params = {
