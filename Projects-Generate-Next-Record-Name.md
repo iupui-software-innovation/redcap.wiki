@@ -2,9 +2,9 @@
 ### Method Usage
 ```javascript
 redcap.projects.generateNextRecordName (function(err, res) {
-      expect (error).to.be.null;
-      expect (res).to.be.a ('number');
-      done ();
+      if (err)
+        // error handling
+      // res contains the next record id
 }
 ```  
 
