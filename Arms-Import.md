@@ -21,8 +21,7 @@ Imports arms into a project or rename currently existing arms. Returns the numbe
   };
 
   redcap.arms.import (params, function (error, res) {
-    expect(error).to.be.null;
-    expect (res).to.be.a ('number').that.equals (1);
-    done ();
+      // error containts oprtional errors
+      // res is return value
   });
 ```
