@@ -1,6 +1,9 @@
-
-## Import Arms
 Imports arms into a project or rename currently existing arms. Returns the number of arms imported.
+
+### Required Parameters
+* ```override```: If set to 1, all existing arms are erased and any new arms in data will be imported. By default, this is set to 0, which only allows adding arms and renaming existing ones.
+* ```data```: The arms you wish to import/update. Arms must contain two attributes. `arm_num` and `name`.
+
 
 ### Method Usage
 ```javascript
@@ -20,8 +23,3 @@ Imports arms into a project or rename currently existing arms. Returns the numbe
     done ();
   });
 ```
-
-### Required Parameters
-* ```override```: If set to 1, all existing arms are erased and any new arms in data will be imported. By default, this is set to 0, which only allows adding arms and renaming existing ones.
-* ```data```: The arms you wish to import/update. Arms must contain two attributes. `arm_num` and `name`.
-
