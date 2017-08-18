@@ -1,6 +1,10 @@
-
-## Delete Events
 Deletes events in a given array. This method only works if a project is in Development status due to its destructive nature. Any events that are deleted will also have any records/data that have been collected with that event deleted.
+
+### Required Parameters
+* ```events```: An array of event names for events you wish to delete.
+
+### Return Value
+* Return the Number of Events deleted
 
 ### Method Usage
 ```javascript
@@ -16,6 +20,3 @@ Deletes events in a given array. This method only works if a project is in Devel
       done ();
     });
 ```
-
-### Required Parameters
-* ```events```: An array of event names for events you wish to delete.
