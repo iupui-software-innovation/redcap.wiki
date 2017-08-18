@@ -1,6 +1,10 @@
-
-## Delete Arms
 Deletes arms in a given array. This method only works if a project is in Development status due to its destructive nature. Any arms that are deleted will also have their corresponding events deleted, as will any records/data that have been collected with that arm. Returns the number of arms deleted.
+
+### Required Parameters
+* ```arms```: An array of arms you wish to delete.
+
+### Return Value
+* Number of Arms deleted
 
 ### Method Usage
 ```javascript
@@ -9,11 +13,7 @@ Deletes arms in a given array. This method only works if a project is in Develop
     };
 
     redcap.arms.delete (params, function (error, res) {
-      expect (error).to.be.null;
-      expect (res).to.be.a ('number').that.equals (2);
-      done ();
+      // error containts oprtional errors
+      // res is return value
     });
 ```
-
-### Required Parameters
-* ```arms```: An array of arms you wish to delete.
