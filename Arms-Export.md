@@ -5,7 +5,7 @@ Exports all the arms for a given project unless given an array of arms to export
 * ```arms```: An array of specific arms you wish to pull.
 
 ### Return Value
-
+* returns Arms for the project 
 
 ## Method Usage
 ```javascript
