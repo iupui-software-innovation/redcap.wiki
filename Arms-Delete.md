@@ -4,7 +4,7 @@ Deletes arms in a given array. This method only works if a project is in Develop
 * ```arms```: An array of arms you wish to delete.
 
 ### Return Value
-* Number of Arms deleted
+* Return the Number of Arms deleted
 
 ### Method Usage
 ```javascript
