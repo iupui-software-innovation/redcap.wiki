@@ -6,6 +6,7 @@ Imports arms into a project or rename currently existing arms. Returns the numbe
 
 
 ### Return Value
+* Number of Arms imported
 
 
 ### Method Usage
