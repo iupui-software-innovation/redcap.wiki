@@ -1,11 +1,10 @@
 Exports all the events for a given project in an array unless given an array of arms to export events from.
 
-### Return Value
-* Returns Events for the project 
-
-
 ### Optional Parameters
 * ```arms```: An array of specific arms you wish to pull events for.
+
+### Return Value
+* Returns Events for the project 
 
 ### Method Usage
 ```javascript
