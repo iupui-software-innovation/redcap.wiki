@@ -5,6 +5,9 @@ Imports arms into a project or rename currently existing arms. Returns the numbe
 * ```data```: The arms you wish to import/update. Arms must contain two attributes. `arm_num` and `name`.
 
 
+### Return Value
+
+
 ### Method Usage
 ```javascript
   var params = {
