@@ -1,6 +1,13 @@
-
-## Export PDF File of Instruments
 Exports a PDF file with the project's instruments. If certain optional parameters are added, you can specify what instruments and records you want to use.
+
+### Optional Parameters
+* ```allRecords```: If this parameter is given any value, all instruments (and events, if longitudinal) and data from all records will be returned. Event, Record, and Instrument will be ignored if this parameter is passed.
+* ```event```: The specific event name (for longitudinal projects only).
+* ```instrument```: The instrument name show in the second column of the Data Dictionary.
+* ```record```: The record ID. The record's name in the project.
+
+### Return Value
+*
 
 ### Method Usage
 ```javascript
@@ -13,14 +20,7 @@ Exports a PDF file with the project's instruments. If certain optional parameter
     };
 
     redcap.instruments.exportPdf (params, function (err, res) {
-      expect (err).to.be.null;
-      done ();
+      // error containts oprtional errors
+      // res is return value
     });
 ```
-
-### Optional Parameters
-* ```allRecords```: If this parameter is given any value, all instruments (and events, if longitudinal) and data from all records will be returned. Event, Record, and Instrument will be ignored if this parameter is passed.
-* ```event```: The specific event name (for longitudinal projects only).
-* ```instrument```: The instrument name show in the second column of the Data Dictionary.
-* ```record```: The record ID. The record's name in the project.
-
