@@ -1,5 +1,11 @@
-## Export Project Info
 Allows you to export various attributes of a project. The following attributes will be returned:
+
+### Optional Parameters
+This method does not require any parameters.
+
+### Return Value
+* Returns the Attributes for the project. The format of the return is specified below.
+
 ```
 project_id, project_title, creation_time, production_time, in_production, project_language, purpose, 
 purpose_other, project_notes, custom_record_label, secondary_unique_field, is_longitudinal, surveys_enabled, 
@@ -11,12 +17,7 @@ Boolean values will be represented by a 1 (true) or 0 (false) and dates/times wi
 ### Method Usage
 ```javascript
 redcap.projects.export (function(err, res) {
-      expect (err).to.be.null;
-      expect (res).to.not.be.empty;
-      expect (res.project_title).to.equal ('REDCap.js (Test)');
-      done ();
+      // error containts oprtional errors
+      // res is return value
 }
 ```  
-
-### Optional Parameters
-This method does not require any parameters.
