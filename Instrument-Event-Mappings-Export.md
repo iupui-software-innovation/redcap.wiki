@@ -1,6 +1,10 @@
-
-## Export Instrument-Event Mappings
 Exports an array of objects that represent the instrument-event mappings for the project.
+
+### Optional Parameters
+* ```arms```: An array of arm numbers you want to pull events for. By default, all events will be pulled.
+
+### Return Value
+* Return the project's Instrument-event mappings.
 
 ### Method Usage
 ```javascript
@@ -9,12 +13,7 @@ Exports an array of objects that represent the instrument-event mappings for the
     };
 
     redcap.instruments.exportMappings (params, function (err, res) {
-      expect (err).to.be.null;
-      expect (res).to.not.be.null;
-      expect (res).to.be.an ('array');
-      done ();
+      // error containts oprtional errors
+      // res is return value
     });
 ```
-
-### Optional Parameters
-* ```arms```: An array of arm numbers you want to pull events for. By default, all events will be pulled.
