@@ -1,5 +1,11 @@
-## Import Metadata
-Allows the user to import metadata for the project. If REDCap works as intended, it should create a snapshot of the data dictionary before this method is called, should you import bad data. Returns the number of values updated.
+Allows the user to import metadata for the project. If REDCap works as intended, it should create a snapshot of the data dictionary before this method is called, should you import bad data. 
+
+### Required Parameters
+* ```data```: The formatted data that will be imported. Please check REDCap's API documentation for a full explanation of the formatting for your input.
+
+### Return Value
+* Returns the number of fields imported.
+
 ### Method Name
 ```javascript
     var params = {
@@ -7,12 +13,7 @@ Allows the user to import metadata for the project. If REDCap works as intended,
     };
 
     importInfo (params, function (err, res) {
-      console.log (err);
-      expect (err).to.be.null;
-      expect (res).to.be.a ('number');
-      done ();
+      // error containts oprtional errors
+      // res is return value
     });
 ```
-
-### Required Parameters
-* ```data```: The formatted data that will be imported. Please check REDCap's API documentation for a full explanation of the formatting for your input.
