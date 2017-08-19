@@ -1,5 +1,10 @@
-## Import Project Info
 Allows you to import basic project attributes. Please check the export method documentation for a list of all attributes that can be imported. Returns the number of values accepted from the import, even if the new value is the same.
+
+### Required Parameters
+* ```data```: A hash of project attributes to be updated. Boolean attributes should have their value represented by 0 or 1. Attributes that can be updated are: project_title, project_language, purpose, purpose_other, project_notes, custom_record_label, secondary_unique_field, is_longitudinal, surveys_enabled, scheduling_enabled, record_autonumbering_enabled, randomization_enabled, project_irb_number, project_grant_number, project_pi_firstname, project_pi_lastname, display_today_now_button
+
+### Return Value
+* Return the total numbers of values updated and accepted to the project's settings.
 
 ### Method Usage
 ```javascript
@@ -11,11 +16,7 @@ var params = {
 };
 
 redcap.projects.import (params, function(err, res) {
-    expect (err).to.be.null;
-    expect (res).to.equal (2);
-    done ();
+    // error containts oprtional errors
+    // res is return value
 });
 ```
-
-### Required Parameters
-* ```data```: A hash of project attributes to be updated. Boolean attributes should have their value represented by 0 or 1. Attributes that can be updated are: project_title, project_language, purpose, purpose_other, project_notes, custom_record_label, secondary_unique_field, is_longitudinal, surveys_enabled, scheduling_enabled, record_autonumbering_enabled, randomization_enabled, project_irb_number, project_grant_number, project_pi_firstname, project_pi_lastname, display_today_now_button
