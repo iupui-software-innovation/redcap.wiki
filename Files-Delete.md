@@ -1,6 +1,14 @@
-
-## Delete File
 Deletes a file at a given record, field, and event.
+
+### Required Parameters
+* ```record```: The record of the file you want to delete.
+* ```field```: The name of the field where the file is located.
+* ```event```: (Only for longitudinal projects, leave as a blank string otherwise) The unique event name.
+* ```repeat_instance```: (Only for projects with repeating instruments or events) The repeat instance number of the repeating event/instrument. The default value is ```1```.
+
+### Return Value
+*
+
 ### Method Usage
 ```javascript
     var params = {
@@ -11,13 +19,7 @@ Deletes a file at a given record, field, and event.
     };
 
     redcap.files.delete (params, function (err, res) {
-      expect (err).to.be.null;
-      done ();
+      // error containts oprtional errors
+      // res is return value
     });
 ```
-
-### Required Parameters
-* ```record```: The record of the file you want to delete.
-* ```field```: The name of the field where the file is located.
-* ```event```: (Only for longitudinal projects, leave as a blank string otherwise) The unique event name.
-* ```repeat_instance```: (Only for projects with repeating instruments or events) The repeat instance number of the repeating event/instrument. The default value is ```1```.
