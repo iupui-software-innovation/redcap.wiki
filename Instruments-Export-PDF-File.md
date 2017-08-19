@@ -7,7 +7,7 @@ Exports a PDF file with the project's instruments. If certain optional parameter
 * ```record```: The record ID. The record's name in the project.
 
 ### Return Value
-*
+* Return a PDF File contatining project instruments.
 
 ### Method Usage
 ```javascript
