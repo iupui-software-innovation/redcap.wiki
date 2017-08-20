@@ -1,12 +1,15 @@
-## Generate Next Record Name
-### Method Usage
-```javascript
-redcap.projects.generateNextRecordName (function(err, res) {
-      if (err)
-        // error handling
-      // res contains the next record id
-}
-```  
+This method exports the next potential record ID for a project. It generates the next record name by determining the current maximum numerical record ID and then increment it by one.This method does not create a new record but determines what the next record name would be.
 
 ### Optional Parameters
 This method does not require any parameters (you do still have to pass a params object at this time, however).
+
+### Return Value
+* Returns the maximum integer record ID + 1.
+
+### Method Usage
+```javascript
+redcap.projects.generateNextRecordName (function(err, res) {
+      // error containts oprtional errors
+      // res is return value
+}
+```  
