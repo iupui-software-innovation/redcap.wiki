@@ -8,7 +8,7 @@ This method does not have any Optional or require parameters.
 
 ### Method Usage
 ```javascript
-redcap.projects.generateNextRecordName (params, function(err, res) {
+redcap.projects.generateNextRecordName (function(err, res) {
       // error containts oprtional errors
       // res is return value
 }
