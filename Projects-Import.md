@@ -1,4 +1,4 @@
-Allows you to import basic project attributes. Please check the export method documentation for a list of all attributes that can be imported. Returns the number of values accepted from the import, even if the new value is the same.
+Allows you to import basic project attributes. Please check the export method documentation for a list of all attributes that can be imported. 
 
 ### Required Parameters
 * ```data```: A hash of project attributes to be updated. Boolean attributes should have their value represented by 0 or 1. Attributes that can be updated are:
@@ -13,7 +13,7 @@ Boolean values will be represented by a 1 (true) or 0 (false) and dates/times wi
 
 
 ### Return Value
-* Return the total numbers of values updated and accepted to the project's settings.
+* Return the total numbers of values updated and accepted to the project's settings, even if the new value is the same.
 
 ### Method Usage
 ```javascript
