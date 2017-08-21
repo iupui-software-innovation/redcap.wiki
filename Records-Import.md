@@ -37,10 +37,7 @@ var params = {
 };
 
 redcap.records.importRecords (params, function (err, res) {
-  if (err) {
-    // handle error
-    return;
-  }
-  console.log (res); // res will contain the count object described above
+   // error containts oprtional errors
+   // res is return value
 });
 ```
