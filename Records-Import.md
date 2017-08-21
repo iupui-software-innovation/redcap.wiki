@@ -13,6 +13,8 @@ eav: [ { record: "1", field_name: "some_field", value: 0 }, { record: "1", field
 flat: [ { record_id: "1", some_field: 1, some_other_field: 1 }, { record_id: "2", some_field: 1, some_other_field: 1 } ]
 ```
 
+### Return Value
+* Returns the content specified by the returnContent.
 
 ### Method Usage
 ```javascript
