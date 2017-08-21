@@ -8,3 +8,15 @@ Allows you to delete records from the project.
 
 ### Return Value
 * Returns the number of records deleted.
+
+### Method Usage
+```javascript
+
+var params = {
+   records: recs
+};
+
+redcap.records.importRecords (params, function (err, res) {
+   // error containts oprtional errors
+   // res is return value
+}
