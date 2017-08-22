@@ -14,6 +14,12 @@ Exports a list of field names (i.e. variables used during exports and imports). 
 
     redcap.fieldNames.export (params, function (error, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ``
