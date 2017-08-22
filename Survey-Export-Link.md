@@ -21,6 +21,12 @@ Exports a string containing a link to a given survey.
 
     redcap.survey.exportLink (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
