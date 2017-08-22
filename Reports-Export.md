@@ -23,6 +23,12 @@ Please note that all data export through this format will be in a flat format, n
 
   redcap.reports.export (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
   });
 ```
