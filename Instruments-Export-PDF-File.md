@@ -21,6 +21,12 @@ Exports a PDF file with the project's instruments. If certain optional parameter
 
     redcap.instruments.exportPdf (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
