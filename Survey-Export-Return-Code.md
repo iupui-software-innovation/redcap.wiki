@@ -11,15 +11,21 @@ Exports a string that contains a unique return code for a given record and instr
 
 ### Method Usage
 ```javascript
-    var params = {
+   var params = {
       instrument: 'effective_transitional_care_checklist',
       event: '',
       record: '1',
       repeat_instance: '1'
-    };
+   };
 
-    redcap.survey.exportReturnCode (params, function (err, res) {
+   redcap.survey.exportReturnCode (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
-    });
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
+   });
 ```
