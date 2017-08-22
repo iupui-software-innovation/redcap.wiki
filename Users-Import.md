@@ -19,12 +19,18 @@ lock_records_all_forms, forms
 
 ### Method Usage
 ```javascript
-    var params = {
+  var params = {
       data: []
-    };
+  };
 
-    redcap.users.import (params, function (err, res) {
+  redcap.users.import (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
-    });
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
+  });
 ```
