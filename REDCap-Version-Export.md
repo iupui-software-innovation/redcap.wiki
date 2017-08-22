@@ -8,9 +8,13 @@ There are no required/optional parameters to get the REDCap Version.
 ### Method Usage
 ```javascript
     redcap.redcapVersion.export (function (error, res) {
-      expect (error).to.be.null;
-      expect (res).to.not.be.null;
-      expect (res).to.be.a ('string');
-      done ();
+      // error containts oprtional errors
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
