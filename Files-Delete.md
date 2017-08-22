@@ -7,7 +7,7 @@ Deletes a file at a given record, field, and event.
 * ```repeat_instance```: (Only for projects with repeating instruments or events) The repeat instance number of the repeating event/instrument. The default value is ```1```.
 
 ### Return Value
-*
+* Returns the number of Files deleted.
 
 ### Method Usage
 ```javascript
