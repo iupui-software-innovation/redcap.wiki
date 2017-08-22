@@ -1,6 +1,9 @@
 ## Import Users
 Allows you to add/remove users to/from your projects. Returns the number of users added/updated.
 
+### Required Parameters
+* ```data```: The formatted data that will be imported. Check the API documentation for a full explanation of the formatting.
+
 ### Method Usage
 ```javascript
     var params = {
@@ -8,12 +11,7 @@ Allows you to add/remove users to/from your projects. Returns the number of user
     };
 
     redcap.users.import (params, function (err, res) {
-      expect (err).to.be.null;
-      expect (res).to.not.be.null;
-      expect (res).to.be.a ('number');
-      done ();
+      // error containts oprtional errors
+      // res is return value
     });
 ```
-
-### Required Parameters
-* ```data```: The formatted data that will be imported. Check the API documentation for a full explanation of the formatting.
