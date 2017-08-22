@@ -16,6 +16,12 @@ Exports all metadata for the project in an array unless given an array of forms/
 
     redcap.metadata.export (params, function (error, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
