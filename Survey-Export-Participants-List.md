@@ -13,13 +13,19 @@ email, email_occurrence, identifier, invitation_sent_status, invitation_send_tim
 
 ### Method Usage
 ```javascript
-    var params = {
+   var params = {
       instrument: 'effective_transitional_care_checklist',
       event: 'event_1_arm_1'
-    };
+   };
 
-    redcap.survey.exportParticipants (params, function (err, res) {
+   redcap.survey.exportParticipants (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
-    });
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
+   });
 ```
