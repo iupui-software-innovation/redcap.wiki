@@ -10,18 +10,24 @@ Imports events into a project or change the attributes of currently existing eve
 ### Method Usage
 ```javascript
       var params = {
-        data: [
-          {
-            event_name: "import_test_event",
-            arm_num: "1",
-            unique_event_name: "import_test_event_arm_1"
-          }
-        ],
-        override: 0
+         data: [
+           {
+             event_name: "import_test_event",
+             arm_num: "1",
+             unique_event_name: "import_test_event_arm_1"
+           }
+         ],
+         override: 0
       };
 
       redcap.events.import (params, function (error, res) {
          // error containts oprtional errors
-         // res is return value
+         if (err) {
+            // handle error
+         }
+         else {
+             // res is return value
+             console.log (res);
+         }
       });
 ```
