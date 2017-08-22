@@ -25,7 +25,13 @@ var params = {
 };
 
 redcap.projects.import (params, function(err, res) {
-    // error containts oprtional errors
-    // res is return value
+      // error containts oprtional errors
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
 });
 ```
