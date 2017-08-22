@@ -20,6 +20,12 @@ Allows the user to import an array of objects that represent the instrument-even
 
       redcap.instruments.importMappings (params, function (err, res) {
          // error containts oprtional errors
-         // res is return value
+         if (err) {
+            // handle error
+         }
+         else {
+            // res is return value
+            console.log (res);
+         }
       });
 ```
