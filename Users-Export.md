@@ -17,8 +17,14 @@ lock_records_all_forms, forms
 
 ### Method Usage
 ```javascript
-    redcap.users.export (function (err, res) {
+  redcap.users.export (function (err, res) {
       // error containts oprtional errors
-      // res is return value
-    });
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
+  });
 ```
