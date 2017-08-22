@@ -16,7 +16,13 @@ Deletes events in a given array. This method only works if a project is in Devel
     };
 
     deleteEvents (params, function (error, res) {
-      expect (res).to.be.a ('number').that.equals (2);
-      done ();
+      // error containts oprtional errors
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
