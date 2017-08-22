@@ -12,14 +12,14 @@ Exports a string containing a link to a given survey.
 
 ### Method Usage
 ```javascript
-    var params = {
+   var params = {
       instrument: 'effective_transitional_care_checklist',
       event: '',
       record: '1',
       repeat_instance: '1'
-    };
+   };
 
-    redcap.survey.exportLink (params, function (err, res) {
+   redcap.survey.exportLink (params, function (err, res) {
       // error containts oprtional errors
       if (err) {
           // handle error
@@ -28,5 +28,5 @@ Exports a string containing a link to a given survey.
           // res is return value
           console.log (res);
       }
-    });
+   });
 ```
