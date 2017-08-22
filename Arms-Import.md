@@ -23,6 +23,12 @@ Imports arms into a project or rename currently existing arms. Returns the numbe
 
   redcap.arms.import (params, function (error, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
   });
 ```
