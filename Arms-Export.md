@@ -15,6 +15,12 @@ Exports all the arms for a given project unless given an array of arms to export
 
     redcap.arms.export (params, function (error, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
