@@ -1,5 +1,5 @@
 ## Import Users
-Allows you to add/remove users to/from your projects. Returns the number of users added/updated.
+Allows you to add users to your projects.
 
 ### Required Parameters
 * ```data```: The formatted data that will be imported. Check below the data formatting.
