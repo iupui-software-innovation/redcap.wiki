@@ -8,12 +8,18 @@ Exports a string containing a link to the Survey Queue if your project has the S
 
 ### Method Usage
 ```javascript
-    var params = {
+   var params = {
       record: '1'
-    };
+   };
 
-    redcap.survey.exportQueueLink (params, function (err, res) {
+   redcap.survey.exportQueueLink (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
-    });
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
+   });
 ```
