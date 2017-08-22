@@ -9,7 +9,7 @@ Imports a file provided by the user to a given record, field, and event.
 * ```directory```: The location of the file within the filesystem. If no directory is given, the module will check the root directory of redcap.js by default.
 
 ### Return Value
-* Returns the number of fields imported.
+* Returns the number of files imported.
 
 ### Method Usage
 ```javascript
