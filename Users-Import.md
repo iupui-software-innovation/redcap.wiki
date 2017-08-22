@@ -14,6 +14,9 @@ record_rename, record_delete, lock_records_customization, lock_records,
 lock_records_all_forms, forms
 ```
 
+### Return Value
+* Returns the number of users added.
+
 ### Method Usage
 ```javascript
     var params = {
