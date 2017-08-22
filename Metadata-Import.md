@@ -14,6 +14,12 @@ Allows the user to import metadata for the project. If REDCap works as intended,
 
     importInfo (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
