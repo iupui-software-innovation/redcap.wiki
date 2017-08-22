@@ -18,6 +18,12 @@ Boolean values will be represented by a 1 (true) or 0 (false) and dates/times wi
 ```javascript
 redcap.projects.export (function(err, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
 }
 ```  
