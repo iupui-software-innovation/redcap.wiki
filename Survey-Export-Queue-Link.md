@@ -1,5 +1,10 @@
-## Export Survey Queue Link
 Exports a string containing a link to the Survey Queue if your project has the Survey Queue feature enabled.
+
+### Required Parameters
+* ```record```: The record ID. The record's name in the project.
+
+### Return Value
+* Returns a link (URL) to a Survey Queue.
 
 ### Method Usage
 ```javascript
@@ -8,12 +13,7 @@ Exports a string containing a link to the Survey Queue if your project has the S
     };
 
     redcap.survey.exportQueueLink (params, function (err, res) {
-      expect (err).to.be.null;
-      expect (res).to.be.a ('string');
-      done ();
+      // error containts oprtional errors
+      // res is return value
     });
 ```
-
-### Required Parameters
-* ```record```: The record ID. The record's name in the project.
-
