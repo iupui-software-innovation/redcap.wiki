@@ -21,6 +21,12 @@ Exports a file for a given record, field, and event. Currently, the file can onl
 
     redcap.files.export (params, function (err, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
