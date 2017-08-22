@@ -14,6 +14,12 @@ Deletes arms in a given array. This method only works if a project is in Develop
 
     redcap.arms.delete (params, function (error, res) {
       // error containts oprtional errors
-      // res is return value
+      if (err) {
+          // handle error
+      }
+      else {
+          // res is return value
+          console.log (res);
+      }
     });
 ```
