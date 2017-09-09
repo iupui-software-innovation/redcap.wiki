@@ -1,4 +1,4 @@
 # Arms Functions:
-* [Export Arms](wiki/Arms-Export)
-* [Import Arms](wiki/Arms-Import)
-* [Delete Arms](wiki/Arms-Delete)
+* [Export Arms](Arms-Export)
+* [Import Arms](Arms-Import)
+* [Delete Arms](Arms-Delete)
