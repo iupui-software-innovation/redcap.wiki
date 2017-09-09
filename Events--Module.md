@@ -1,4 +1,4 @@
 # Events Functions:
-* [Export Events](https://github.iu.edu/csi/redcap.js/wiki/Events-Export)
-* [Import Events](https://github.iu.edu/csi/redcap.js/wiki/Events-Import)
-* [Delete Events](https://github.iu.edu/csi/redcap.js/wiki/Events-Delete)
+* [Export Events](Events-Export)
+* [Import Events](Events-Import)
+* [Delete Events](Events-Delete)
