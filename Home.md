@@ -4,7 +4,7 @@ https://redcap.uits.iu.edu/api/help/
 ## How to use redcap.js
 Please visit the [usage instructions](wiki/Usage-instructions) page to see how to implement this Node module into your project.
 
-If you're contributing to redcap.js and would like to know how things work, please check out the [internal documentation](https://github.iu.edu/csi/redcap.js/wiki/Internal-documentation).
+If you're contributing to redcap.js and would like to know how things work, please check out the [internal documentation](wiki/Internal-documentation).
 
 ## redcap.js Modules
 * [Arms](https://github.iu.edu/csi/redcap.js/wiki/Arms--Module)
