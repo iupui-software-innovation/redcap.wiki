@@ -7,18 +7,15 @@ Please visit the [usage instructions](wiki/Usage-instructions) page to see how t
 If you're contributing to redcap.js and would like to know how things work, please check out the [internal documentation](wiki/Internal-documentation).
 
 ## redcap.js Modules
-* [Arms](https://github.iu.edu/csi/redcap.js/wiki/Arms--Module)
-* [Events](https://github.iu.edu/csi/redcap.js/wiki/Events--Module)
-* [Field Names](https://github.iu.edu/csi/redcap.js/wiki/Field-Names--Module)
-* [Files](https://github.iu.edu/csi/redcap.js/wiki/Files--Module)
-* [Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instrument--Module)
-* [Metadata](https://github.iu.edu/csi/redcap.js/wiki/Metadata--Module)
-* [Projects](https://github.iu.edu/csi/redcap.js/wiki/Projects--Module)
-* [Records](https://github.iu.edu/csi/redcap.js/wiki/Records--Module)
-* [REDCap Version](https://github.iu.edu/csi/redcap.js/wiki/Redcap-Version--Module)
-* [Reports](https://github.iu.edu/csi/redcap.js/wiki/Reports--Module)
-* [Survey](https://github.iu.edu/csi/redcap.js/wiki/Survey--Module)
-* [Users](https://github.iu.edu/csi/redcap.js/wiki/Users--Module)
-
-## Demo
-*
+* [Arms](wiki/Arms--Module)
+* [Events](wiki/Events--Module)
+* [Field Names](wiki/Field-Names--Module)
+* [Files](wiki/Files--Module)
+* [Instruments](wiki/Instrument--Module)
+* [Metadata](wiki/Metadata--Module)
+* [Projects](wiki/Projects--Module)
+* [Records](wiki/Records--Module)
+* [REDCap Version](wiki/Redcap-Version--Module)
+* [Reports](wiki/Reports--Module)
+* [Survey](wiki/Survey--Module)
+* [Users](wiki/Users--Module)
