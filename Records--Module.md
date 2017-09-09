@@ -1,4 +1,4 @@
 # Records Functions:
-* [Export Records](https://github.iu.edu/csi/redcap.js/wiki/Records-Export)
-* [Import Records](https://github.iu.edu/csi/redcap.js/wiki/Records-Import)
-* [Delete Records](https://github.iu.edu/csi/redcap/wiki/Records-Delete)
+* [Export Records](Records-Export)
+* [Import Records](Records-Import)
+* [Delete Records](Records-Delete)
