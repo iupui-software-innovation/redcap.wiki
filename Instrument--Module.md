@@ -1,5 +1,5 @@
 # Instrument Functions:
-* [Export Instruments (Data Entry Forms)](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Export-(Data-Entry-Forms))
-* [Export PDF File of Instruments](https://github.iu.edu/csi/redcap.js/wiki/Instruments-Export-PDF-File)
-* [Export Instrument-Event Mappings](https://github.iu.edu/csi/redcap.js/wiki/Instrument-Event-Mappings-Export)
-* [Import Instrument-Event Mappings](https://github.iu.edu/csi/redcap.js/wiki/Instrument-Event-Mappings-Import)
+* [Export Instruments (Data Entry Forms)](Instruments-Export-(Data-Entry-Forms))
+* [Export PDF File of Instruments](Instruments-Export-PDF-File)
+* [Export Instrument-Event Mappings](Instrument-Event-Mappings-Export)
+* [Import Instrument-Event Mappings](Instrument-Event-Mappings-Import)
