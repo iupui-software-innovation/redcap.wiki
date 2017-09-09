@@ -1,4 +1,4 @@
 # Projects Functions:
-* [Export Projects](https://github.iu.edu/csi/redcap.js/wiki/Projects-Export-Info)
-* [Import Projects](https://github.iu.edu/csi/redcap/wiki/Projects-Import)
-* [Generate Next Record Name](https://github.iu.edu/csi/redcap.js/wiki/Projects-Generate-Next-Record-Name)
+* [Export Projects](Projects-Export-Info)
+* [Import Projects](Projects-Import)
+* [Generate Next Record Name](Projects-Generate-Next-Record-Name)
